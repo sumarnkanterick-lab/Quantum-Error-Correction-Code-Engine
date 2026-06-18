@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Error Correction Engine",
+  "description": "Simulate, design, and monetize custom Quantum Error Correction Codes (QECC) as production-ready developer APIs",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
